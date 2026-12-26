@@ -1,4 +1,4 @@
-# TachyonEDA
+# ASTROEDA
 
 An open-source, PDK-independent RTL-to-GDSII EDA framework 
 written in C++20, with future GPU acceleration and AI-driven 
