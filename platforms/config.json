@@ -1,8 +1,7 @@
 {
-  "pdk": "sky130A",
-  "node_nm": 130,
-  "pdk_root": "${PDK_ROOT}",
-  "standard_cell_library": "sky130_fd_sc_hd",
-  "voltage": 1.8,
-  "default_corner": "tt_025C_1v80"
+    "name": "sky130A",
+    "node_nm": 130,
+    "root": "${SKY130_PATH}",
+    "cell_library": "sky130_fd_sc_hd",
+    "liberty": "libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
 }
