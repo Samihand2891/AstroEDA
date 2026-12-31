@@ -1,7 +1,25 @@
 {
-    "name": "sky130A",
-    "node_nm": 130,
-    "root": "${SKY130_PATH}",
-    "cell_library": "sky130_fd_sc_hd",
-    "liberty": "libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+    "design": {
+        "top_module": "counter",
+        "verilog_files": ["counter.v"]
+    },
+    "frontend": {
+        "include_dirs": ["include"],
+        "defines": {
+            "WIDTH": "32"
+        }
+    },
+    "platform": {
+        "pdk": "sky130A",
+        "pdk_root": "/path/to/pdk",
+        "standard_cell_library": "sky130_fd_sc_hd"
+    },
+    "timing": {
+        "clock_port": "clk",
+        "clock_period_ns": 10.0
+    },
+    "logging": {
+        "level": "info",
+        "file": "astroeda.log"
+    }
 }
