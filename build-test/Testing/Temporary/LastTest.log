@@ -1,0 +1,1106 @@
+Start testing: Jan 01 19:21 IST
+----------------------------------------------------------
+1/40 Testing: SourceLocationTest.DefaultLocationIsInvalid
+1/40 Test: SourceLocationTest.DefaultLocationIsInvalid
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceLocationTest.DefaultLocationIsInvalid" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceLocationTest.DefaultLocationIsInvalid" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceLocationTest.DefaultLocationIsInvalid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceLocationTest
+[ RUN      ] SourceLocationTest.DefaultLocationIsInvalid
+[       OK ] SourceLocationTest.DefaultLocationIsInvalid (0 ms)
+[----------] 1 test from SourceLocationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceLocationTest.DefaultLocationIsInvalid" end time: Jan 01 19:21 IST
+"SourceLocationTest.DefaultLocationIsInvalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/40 Testing: SourceLocationTest.StoresFileAndOffset
+2/40 Test: SourceLocationTest.StoresFileAndOffset
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceLocationTest.StoresFileAndOffset" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceLocationTest.StoresFileAndOffset" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceLocationTest.StoresFileAndOffset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceLocationTest
+[ RUN      ] SourceLocationTest.StoresFileAndOffset
+[       OK ] SourceLocationTest.StoresFileAndOffset (0 ms)
+[----------] 1 test from SourceLocationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceLocationTest.StoresFileAndOffset" end time: Jan 01 19:21 IST
+"SourceLocationTest.StoresFileAndOffset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/40 Testing: SourceLocationTest.EqualityChecksFileAndOffset
+3/40 Test: SourceLocationTest.EqualityChecksFileAndOffset
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceLocationTest.EqualityChecksFileAndOffset" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceLocationTest.EqualityChecksFileAndOffset" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceLocationTest.EqualityChecksFileAndOffset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceLocationTest
+[ RUN      ] SourceLocationTest.EqualityChecksFileAndOffset
+[       OK ] SourceLocationTest.EqualityChecksFileAndOffset (0 ms)
+[----------] 1 test from SourceLocationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SourceLocationTest.EqualityChecksFileAndOffset" end time: Jan 01 19:21 IST
+"SourceLocationTest.EqualityChecksFileAndOffset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/40 Testing: SourceManagerTest.RegisterFile
+4/40 Test: SourceManagerTest.RegisterFile
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.RegisterFile" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.RegisterFile" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.RegisterFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.RegisterFile
+[       OK ] SourceManagerTest.RegisterFile (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.RegisterFile" end time: Jan 01 19:21 IST
+"SourceManagerTest.RegisterFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/40 Testing: SourceManagerTest.ResolveLineColumn
+5/40 Test: SourceManagerTest.ResolveLineColumn
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.ResolveLineColumn" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.ResolveLineColumn" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.ResolveLineColumn
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.ResolveLineColumn
+[       OK ] SourceManagerTest.ResolveLineColumn (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.ResolveLineColumn" end time: Jan 01 19:21 IST
+"SourceManagerTest.ResolveLineColumn" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/40 Testing: SourceManagerTest.ExtractLine
+6/40 Test: SourceManagerTest.ExtractLine
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.ExtractLine" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.ExtractLine" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.ExtractLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.ExtractLine
+[       OK ] SourceManagerTest.ExtractLine (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.ExtractLine" end time: Jan 01 19:21 IST
+"SourceManagerTest.ExtractLine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/40 Testing: SourceManagerTest.ExtractSourceRange
+7/40 Test: SourceManagerTest.ExtractSourceRange
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.ExtractSourceRange" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.ExtractSourceRange" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.ExtractSourceRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.ExtractSourceRange
+[       OK ] SourceManagerTest.ExtractSourceRange (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.ExtractSourceRange" end time: Jan 01 19:21 IST
+"SourceManagerTest.ExtractSourceRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/40 Testing: SourceManagerTest.InvalidFileID
+8/40 Test: SourceManagerTest.InvalidFileID
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.InvalidFileID" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.InvalidFileID" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.InvalidFileID
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.InvalidFileID
+[       OK ] SourceManagerTest.InvalidFileID (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.InvalidFileID" end time: Jan 01 19:21 IST
+"SourceManagerTest.InvalidFileID" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/40 Testing: SourceManagerTest.InvalidOffset
+9/40 Test: SourceManagerTest.InvalidOffset
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.InvalidOffset" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.InvalidOffset" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.InvalidOffset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.InvalidOffset
+[       OK ] SourceManagerTest.InvalidOffset (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.InvalidOffset" end time: Jan 01 19:21 IST
+"SourceManagerTest.InvalidOffset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/40 Testing: SourceManagerTest.EndOfFile
+10/40 Test: SourceManagerTest.EndOfFile
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.EndOfFile" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.EndOfFile" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.EndOfFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.EndOfFile
+[       OK ] SourceManagerTest.EndOfFile (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.EndOfFile" end time: Jan 01 19:21 IST
+"SourceManagerTest.EndOfFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/40 Testing: SourceManagerTest.EmptyFile
+11/40 Test: SourceManagerTest.EmptyFile
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.EmptyFile" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.EmptyFile" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.EmptyFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.EmptyFile
+[       OK ] SourceManagerTest.EmptyFile (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.EmptyFile" end time: Jan 01 19:21 IST
+"SourceManagerTest.EmptyFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/40 Testing: SourceManagerTest.CRLFLineEndings
+12/40 Test: SourceManagerTest.CRLFLineEndings
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.CRLFLineEndings" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.CRLFLineEndings" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.CRLFLineEndings
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.CRLFLineEndings
+[       OK ] SourceManagerTest.CRLFLineEndings (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.CRLFLineEndings" end time: Jan 01 19:21 IST
+"SourceManagerTest.CRLFLineEndings" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/40 Testing: SourceManagerTest.StableContentView
+13/40 Test: SourceManagerTest.StableContentView
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.StableContentView" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.StableContentView" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.StableContentView
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.StableContentView
+[       OK ] SourceManagerTest.StableContentView (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.StableContentView" end time: Jan 01 19:21 IST
+"SourceManagerTest.StableContentView" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/40 Testing: SourceManagerTest.LoadsDiskFileAndPreservesBytes
+14/40 Test: SourceManagerTest.LoadsDiskFileAndPreservesBytes
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.LoadsDiskFileAndPreservesBytes" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.LoadsDiskFileAndPreservesBytes" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.LoadsDiskFileAndPreservesBytes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.LoadsDiskFileAndPreservesBytes
+[       OK ] SourceManagerTest.LoadsDiskFileAndPreservesBytes (2 ms)
+[----------] 1 test from SourceManagerTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.LoadsDiskFileAndPreservesBytes" end time: Jan 01 19:21 IST
+"SourceManagerTest.LoadsDiskFileAndPreservesBytes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/40 Testing: SourceManagerTest.ReusesFileIdForEquivalentPaths
+15/40 Test: SourceManagerTest.ReusesFileIdForEquivalentPaths
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.ReusesFileIdForEquivalentPaths" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.ReusesFileIdForEquivalentPaths" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.ReusesFileIdForEquivalentPaths
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.ReusesFileIdForEquivalentPaths
+[       OK ] SourceManagerTest.ReusesFileIdForEquivalentPaths (3 ms)
+[----------] 1 test from SourceManagerTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.ReusesFileIdForEquivalentPaths" end time: Jan 01 19:21 IST
+"SourceManagerTest.ReusesFileIdForEquivalentPaths" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/40 Testing: SourceManagerTest.RejectsMissingFileWithoutRegisteringIt
+16/40 Test: SourceManagerTest.RejectsMissingFileWithoutRegisteringIt
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.RejectsMissingFileWithoutRegisteringIt" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.RejectsMissingFileWithoutRegisteringIt" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.RejectsMissingFileWithoutRegisteringIt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.RejectsMissingFileWithoutRegisteringIt
+[       OK ] SourceManagerTest.RejectsMissingFileWithoutRegisteringIt (4 ms)
+[----------] 1 test from SourceManagerTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.RejectsMissingFileWithoutRegisteringIt" end time: Jan 01 19:21 IST
+"SourceManagerTest.RejectsMissingFileWithoutRegisteringIt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/40 Testing: SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges
+17/40 Test: SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SourceManagerTest
+[ RUN      ] SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges
+[       OK ] SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges (0 ms)
+[----------] 1 test from SourceManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges" end time: Jan 01 19:21 IST
+"SourceManagerTest.RejectsReversedCrossFileAndInvalidRanges" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/40 Testing: DiagnosticsTest.CountsErrors
+18/40 Test: DiagnosticsTest.CountsErrors
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=DiagnosticsTest.CountsErrors" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"DiagnosticsTest.CountsErrors" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DiagnosticsTest.CountsErrors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagnosticsTest
+[ RUN      ] DiagnosticsTest.CountsErrors
+[       OK ] DiagnosticsTest.CountsErrors (0 ms)
+[----------] 1 test from DiagnosticsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiagnosticsTest.CountsErrors" end time: Jan 01 19:21 IST
+"DiagnosticsTest.CountsErrors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/40 Testing: DiagnosticsTest.CountsWarningsButNotNotes
+19/40 Test: DiagnosticsTest.CountsWarningsButNotNotes
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=DiagnosticsTest.CountsWarningsButNotNotes" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"DiagnosticsTest.CountsWarningsButNotNotes" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DiagnosticsTest.CountsWarningsButNotNotes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagnosticsTest
+[ RUN      ] DiagnosticsTest.CountsWarningsButNotNotes
+[       OK ] DiagnosticsTest.CountsWarningsButNotNotes (0 ms)
+[----------] 1 test from DiagnosticsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiagnosticsTest.CountsWarningsButNotNotes" end time: Jan 01 19:21 IST
+"DiagnosticsTest.CountsWarningsButNotNotes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/40 Testing: DiagnosticsTest.CountsFatalAsError
+20/40 Test: DiagnosticsTest.CountsFatalAsError
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=DiagnosticsTest.CountsFatalAsError" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"DiagnosticsTest.CountsFatalAsError" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DiagnosticsTest.CountsFatalAsError
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagnosticsTest
+[ RUN      ] DiagnosticsTest.CountsFatalAsError
+[       OK ] DiagnosticsTest.CountsFatalAsError (0 ms)
+[----------] 1 test from DiagnosticsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiagnosticsTest.CountsFatalAsError" end time: Jan 01 19:21 IST
+"DiagnosticsTest.CountsFatalAsError" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/40 Testing: DiagnosticsTest.PrintsLocationSourceLineAndCaret
+21/40 Test: DiagnosticsTest.PrintsLocationSourceLineAndCaret
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=DiagnosticsTest.PrintsLocationSourceLineAndCaret" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"DiagnosticsTest.PrintsLocationSourceLineAndCaret" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DiagnosticsTest.PrintsLocationSourceLineAndCaret
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagnosticsTest
+[ RUN      ] DiagnosticsTest.PrintsLocationSourceLineAndCaret
+[       OK ] DiagnosticsTest.PrintsLocationSourceLineAndCaret (0 ms)
+[----------] 1 test from DiagnosticsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DiagnosticsTest.PrintsLocationSourceLineAndCaret" end time: Jan 01 19:21 IST
+"DiagnosticsTest.PrintsLocationSourceLineAndCaret" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/40 Testing: DiagnosticsTest.PrintsMessagesWithoutValidLocation
+22/40 Test: DiagnosticsTest.PrintsMessagesWithoutValidLocation
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=DiagnosticsTest.PrintsMessagesWithoutValidLocation" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"DiagnosticsTest.PrintsMessagesWithoutValidLocation" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DiagnosticsTest.PrintsMessagesWithoutValidLocation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagnosticsTest
+[ RUN      ] DiagnosticsTest.PrintsMessagesWithoutValidLocation
+[       OK ] DiagnosticsTest.PrintsMessagesWithoutValidLocation (0 ms)
+[----------] 1 test from DiagnosticsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiagnosticsTest.PrintsMessagesWithoutValidLocation" end time: Jan 01 19:21 IST
+"DiagnosticsTest.PrintsMessagesWithoutValidLocation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/40 Testing: DiagnosticsTest.ClearResetsCountsAndMessages
+23/40 Test: DiagnosticsTest.ClearResetsCountsAndMessages
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=DiagnosticsTest.ClearResetsCountsAndMessages" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"DiagnosticsTest.ClearResetsCountsAndMessages" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DiagnosticsTest.ClearResetsCountsAndMessages
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagnosticsTest
+[ RUN      ] DiagnosticsTest.ClearResetsCountsAndMessages
+[       OK ] DiagnosticsTest.ClearResetsCountsAndMessages (0 ms)
+[----------] 1 test from DiagnosticsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiagnosticsTest.ClearResetsCountsAndMessages" end time: Jan 01 19:21 IST
+"DiagnosticsTest.ClearResetsCountsAndMessages" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/40 Testing: LoggerTest.FiltersByMinimumLevel
+24/40 Test: LoggerTest.FiltersByMinimumLevel
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=LoggerTest.FiltersByMinimumLevel" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"LoggerTest.FiltersByMinimumLevel" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = LoggerTest.FiltersByMinimumLevel
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.FiltersByMinimumLevel
+[19:21:03] [WARN] [Core] visible
+[       OK ] LoggerTest.FiltersByMinimumLevel (8 ms)
+[----------] 1 test from LoggerTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.FiltersByMinimumLevel" end time: Jan 01 19:21 IST
+"LoggerTest.FiltersByMinimumLevel" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/40 Testing: LoggerTest.WritesTimestampLevelModuleAndMessage
+25/40 Test: LoggerTest.WritesTimestampLevelModuleAndMessage
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=LoggerTest.WritesTimestampLevelModuleAndMessage" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"LoggerTest.WritesTimestampLevelModuleAndMessage" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = LoggerTest.WritesTimestampLevelModuleAndMessage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.WritesTimestampLevelModuleAndMessage
+[19:21:03] [INFO] [Core] loaded
+[       OK ] LoggerTest.WritesTimestampLevelModuleAndMessage (7 ms)
+[----------] 1 test from LoggerTest (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.WritesTimestampLevelModuleAndMessage" end time: Jan 01 19:21 IST
+"LoggerTest.WritesTimestampLevelModuleAndMessage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/40 Testing: LoggerTest.RejectsInvalidLogPath
+26/40 Test: LoggerTest.RejectsInvalidLogPath
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=LoggerTest.RejectsInvalidLogPath" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"LoggerTest.RejectsInvalidLogPath" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = LoggerTest.RejectsInvalidLogPath
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.RejectsInvalidLogPath
+[       OK ] LoggerTest.RejectsInvalidLogPath (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.RejectsInvalidLogPath" end time: Jan 01 19:21 IST
+"LoggerTest.RejectsInvalidLogPath" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/40 Testing: LoggerTest.OffDisablesAllOutput
+27/40 Test: LoggerTest.OffDisablesAllOutput
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=LoggerTest.OffDisablesAllOutput" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"LoggerTest.OffDisablesAllOutput" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = LoggerTest.OffDisablesAllOutput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.OffDisablesAllOutput
+[       OK ] LoggerTest.OffDisablesAllOutput (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.OffDisablesAllOutput" end time: Jan 01 19:21 IST
+"LoggerTest.OffDisablesAllOutput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/40 Testing: LoggerTest.ChangingLevelAppliesToSubsequentMessages
+28/40 Test: LoggerTest.ChangingLevelAppliesToSubsequentMessages
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=LoggerTest.ChangingLevelAppliesToSubsequentMessages" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"LoggerTest.ChangingLevelAppliesToSubsequentMessages" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = LoggerTest.ChangingLevelAppliesToSubsequentMessages
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.ChangingLevelAppliesToSubsequentMessages
+[19:21:03] [DEBUG] [Core] after
+[       OK ] LoggerTest.ChangingLevelAppliesToSubsequentMessages (5 ms)
+[----------] 1 test from LoggerTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.ChangingLevelAppliesToSubsequentMessages" end time: Jan 01 19:21 IST
+"LoggerTest.ChangingLevelAppliesToSubsequentMessages" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/40 Testing: LoggerTest.ConcurrentWritesKeepEachRecordIntact
+29/40 Test: LoggerTest.ConcurrentWritesKeepEachRecordIntact
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=LoggerTest.ConcurrentWritesKeepEachRecordIntact" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"LoggerTest.ConcurrentWritesKeepEachRecordIntact" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = LoggerTest.ConcurrentWritesKeepEachRecordIntact
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.ConcurrentWritesKeepEachRecordIntact
+[19:21:03] [INFO] [Worker] 1/0
+[19:21:03] [INFO] [Worker] 1/1
+[19:21:03] [INFO] [Worker] 1/2
+[19:21:03] [INFO] [Worker] 1/3
+[19:21:03] [INFO] [Worker] 1/4
+[19:21:03] [INFO] [Worker] 1/5
+[19:21:03] [INFO] [Worker] 1/6
+[19:21:03] [INFO] [Worker] 1/7
+[19:21:03] [INFO] [Worker] 0/0
+[19:21:03] [INFO] [Worker] 0/1
+[19:21:03] [INFO] [Worker] 0/2
+[19:21:03] [INFO] [Worker] 0/3
+[19:21:03] [INFO] [Worker] 0/4
+[19:21:03] [INFO] [Worker] 0/5
+[19:21:03] [INFO] [Worker] 0/6
+[19:21:03] [INFO] [Worker] 0/7
+[19:21:03] [INFO] [Worker] 2/0
+[19:21:03] [INFO] [Worker] 2/1
+[19:21:03] [INFO] [Worker] 2/2
+[19:21:03] [INFO] [Worker] 2/3
+[19:21:03] [INFO] [Worker] 2/4
+[19:21:03] [INFO] [Worker] 2/5
+[19:21:03] [INFO] [Worker] 2/6
+[19:21:03] [INFO] [Worker] 2/7
+[19:21:03] [INFO] [Worker] 3/0
+[19:21:03] [INFO] [Worker] 3/1
+[19:21:03] [INFO] [Worker] 3/2
+[19:21:03] [INFO] [Worker] 3/3
+[19:21:03] [INFO] [Worker] 3/4
+[19:21:03] [INFO] [Worker] 3/5
+[19:21:03] [INFO] [Worker] 3/6
+[19:21:03] [INFO] [Worker] 3/7
+[       OK ] LoggerTest.ConcurrentWritesKeepEachRecordIntact (4 ms)
+[----------] 1 test from LoggerTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.ConcurrentWritesKeepEachRecordIntact" end time: Jan 01 19:21 IST
+"LoggerTest.ConcurrentWritesKeepEachRecordIntact" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/40 Testing: ConfigTest.LoadsExplicitSettingsAndResolvesPaths
+30/40 Test: ConfigTest.LoadsExplicitSettingsAndResolvesPaths
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.LoadsExplicitSettingsAndResolvesPaths" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.LoadsExplicitSettingsAndResolvesPaths" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.LoadsExplicitSettingsAndResolvesPaths
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.LoadsExplicitSettingsAndResolvesPaths
+[       OK ] ConfigTest.LoadsExplicitSettingsAndResolvesPaths (0 ms)
+[----------] 1 test from ConfigTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.LoadsExplicitSettingsAndResolvesPaths" end time: Jan 01 19:21 IST
+"ConfigTest.LoadsExplicitSettingsAndResolvesPaths" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/40 Testing: ConfigTest.AppliesDefaultsToOptionalSections
+31/40 Test: ConfigTest.AppliesDefaultsToOptionalSections
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.AppliesDefaultsToOptionalSections" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.AppliesDefaultsToOptionalSections" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.AppliesDefaultsToOptionalSections
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.AppliesDefaultsToOptionalSections
+[       OK ] ConfigTest.AppliesDefaultsToOptionalSections (4 ms)
+[----------] 1 test from ConfigTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.AppliesDefaultsToOptionalSections" end time: Jan 01 19:21 IST
+"ConfigTest.AppliesDefaultsToOptionalSections" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/40 Testing: ConfigTest.RejectsMissingMandatoryFields
+32/40 Test: ConfigTest.RejectsMissingMandatoryFields
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RejectsMissingMandatoryFields" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RejectsMissingMandatoryFields" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RejectsMissingMandatoryFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RejectsMissingMandatoryFields
+[       OK ] ConfigTest.RejectsMissingMandatoryFields (8 ms)
+[----------] 1 test from ConfigTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RejectsMissingMandatoryFields" end time: Jan 01 19:21 IST
+"ConfigTest.RejectsMissingMandatoryFields" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/40 Testing: ConfigTest.RejectsMalformedJson
+33/40 Test: ConfigTest.RejectsMalformedJson
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RejectsMalformedJson" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RejectsMalformedJson" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RejectsMalformedJson
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RejectsMalformedJson
+[       OK ] ConfigTest.RejectsMalformedJson (4 ms)
+[----------] 1 test from ConfigTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RejectsMalformedJson" end time: Jan 01 19:21 IST
+"ConfigTest.RejectsMalformedJson" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/40 Testing: ConfigTest.RejectsInvalidLogLevel
+34/40 Test: ConfigTest.RejectsInvalidLogLevel
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RejectsInvalidLogLevel" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RejectsInvalidLogLevel" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RejectsInvalidLogLevel
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RejectsInvalidLogLevel
+[       OK ] ConfigTest.RejectsInvalidLogLevel (0 ms)
+[----------] 1 test from ConfigTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RejectsInvalidLogLevel" end time: Jan 01 19:21 IST
+"ConfigTest.RejectsInvalidLogLevel" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/40 Testing: ConfigTest.RejectsMissingRtlFile
+35/40 Test: ConfigTest.RejectsMissingRtlFile
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RejectsMissingRtlFile" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RejectsMissingRtlFile" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RejectsMissingRtlFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RejectsMissingRtlFile
+[       OK ] ConfigTest.RejectsMissingRtlFile (0 ms)
+[----------] 1 test from ConfigTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RejectsMissingRtlFile" end time: Jan 01 19:21 IST
+"ConfigTest.RejectsMissingRtlFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/40 Testing: ConfigTest.RejectsEmptyDesignInputs
+36/40 Test: ConfigTest.RejectsEmptyDesignInputs
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RejectsEmptyDesignInputs" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RejectsEmptyDesignInputs" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RejectsEmptyDesignInputs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RejectsEmptyDesignInputs
+[       OK ] ConfigTest.RejectsEmptyDesignInputs (1 ms)
+[----------] 1 test from ConfigTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RejectsEmptyDesignInputs" end time: Jan 01 19:21 IST
+"ConfigTest.RejectsEmptyDesignInputs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/40 Testing: ConfigTest.RejectsNonPositiveClockPeriod
+37/40 Test: ConfigTest.RejectsNonPositiveClockPeriod
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RejectsNonPositiveClockPeriod" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RejectsNonPositiveClockPeriod" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RejectsNonPositiveClockPeriod
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RejectsNonPositiveClockPeriod
+[       OK ] ConfigTest.RejectsNonPositiveClockPeriod (3 ms)
+[----------] 1 test from ConfigTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RejectsNonPositiveClockPeriod" end time: Jan 01 19:21 IST
+"ConfigTest.RejectsNonPositiveClockPeriod" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/40 Testing: ConfigTest.RequiresArraysForPathLists
+38/40 Test: ConfigTest.RequiresArraysForPathLists
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=ConfigTest.RequiresArraysForPathLists" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"ConfigTest.RequiresArraysForPathLists" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ConfigTest.RequiresArraysForPathLists
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigTest
+[ RUN      ] ConfigTest.RequiresArraysForPathLists
+[       OK ] ConfigTest.RequiresArraysForPathLists (0 ms)
+[----------] 1 test from ConfigTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigTest.RequiresArraysForPathLists" end time: Jan 01 19:21 IST
+"ConfigTest.RequiresArraysForPathLists" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/40 Testing: CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation
+39/40 Test: CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation
+Command: "/home/sammihan/AstroEDA/build-test/tests/astro_tests" "--gtest_filter=CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation" "--gtest_also_run_disabled_tests"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoreIntegrationTest
+[ RUN      ] CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation
+[       OK ] CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation (0 ms)
+[----------] 1 test from CoreIntegrationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation" end time: Jan 01 19:21 IST
+"CoreIntegrationTest.ConfiguresLoggingLoadsRtlAndReportsItsOriginalLocation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/40 Testing: AstroEDA.Startup
+40/40 Test: AstroEDA.Startup
+Command: "/usr/bin/cmake" "-DASTROEDA=/home/sammihan/AstroEDA/build-test/astroeda" "-DTEST_DIRECTORY=/home/sammihan/AstroEDA/build-test/tests/startup" "-P" "/home/sammihan/AstroEDA/tests/integration/check_startup.cmake"
+Directory: /home/sammihan/AstroEDA/build-test/tests
+"AstroEDA.Startup" start time: Jan 01 19:21 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"AstroEDA.Startup" end time: Jan 01 19:21 IST
+"AstroEDA.Startup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 01 19:21 IST

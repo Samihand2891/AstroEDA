@@ -1,4 +1,4 @@
-#include "include/eda/Core/logger.hpp"
+#include "eda/Core/logger.hpp"
 #include <iostream>
 #include <chrono>
 #include <ctime>
@@ -18,9 +18,9 @@ void Logger::setLevel(LogLevel level) {
 }
 
 bool Logger::isEnabled(LogLevel level) const {
-    std :: lock_guad lock(mutex_)
+    std::lock_guard lock(mutex_);
 
-    return level != LogLevel::off &&
+    return level != LogLevel::Off &&
     level >= level_;
 }
 

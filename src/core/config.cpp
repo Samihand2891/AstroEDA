@@ -1,4 +1,4 @@
-#include "eda/core/config.hpp"
+#include "eda/Core/config.hpp"
 
 #include <nlohmann/json.hpp>
 #include <fstream>
@@ -49,7 +49,11 @@ Config Config::load(const fs::path& path) {
     cfg.design.top_module =
         design.at("top_module").get<std::string>();
 
-    for (const auto& rtl : design.at("verilog_files")) {
+    const auto& verilog_files = design.at("verilog_files");
+    if (!verilog_files.is_array()) {
+        throw std::runtime_error("design.verilog_files must be an array");
+    }
+    for (const auto& rtl : verilog_files) {
         cfg.design.verilog_files.push_back(
             resolve(rtl.get<std::string>())
         );
@@ -58,8 +62,11 @@ Config Config::load(const fs::path& path) {
     // Frontend configuration.
     auto frontend = j.value("frontend", json::object());
 
-    for (const auto& dir :
-         frontend.value("include_dirs", json::array())) {
+    const auto include_dirs = frontend.value("include_dirs", json::array());
+    if (!include_dirs.is_array()) {
+        throw std::runtime_error("frontend.include_dirs must be an array");
+    }
+    for (const auto& dir : include_dirs) {
 
         cfg.frontend.include_dirs.push_back(
             resolve(dir.get<std::string>())

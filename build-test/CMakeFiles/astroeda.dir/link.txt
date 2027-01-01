@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/astroeda.dir/app/main.cpp.o -o astroeda  libastro_core.a 

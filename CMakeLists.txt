@@ -1,18 +1,24 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(AstroEDA lLANGUAGES  CXX)
-set(CMAKE_CXX_STANDARD 20)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
+project(AstroEDA LANGUAGES CXX)
 
-add_executable(ASTROEDA app/main.cpp)
+find_package(nlohmann_json REQUIRED)
+find_package(Threads REQUIRED)
 
-target_include_directories(ASTROEDA PRIVATE include)
-
-add_executable(astroeda
-    app/main.cpp
+add_library(astro_core STATIC
     src/core/source_manager.cpp
+    src/core/diagnostics.cpp
+    src/core/logger.cpp
+    src/core/config.cpp
 )
+target_compile_features(astro_core PUBLIC cxx_std_20)
+target_include_directories(astro_core PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_link_libraries(astro_core PRIVATE nlohmann_json::nlohmann_json Threads::Threads)
 
-target_include_directories(astroeda PRIVATE
-    ${PROJECT_SOURCE_DIR}/include
-)
+add_executable(astroeda app/main.cpp)
+target_link_libraries(astroeda PRIVATE astro_core)
+
+include(CTest)
+if(BUILD_TESTING)
+    add_subdirectory(tests)
+endif()

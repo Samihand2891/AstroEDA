@@ -2,7 +2,8 @@
 #include <gtest/gtest.h>
 #include <stdexcept>
 
-#include "eda/core/source_manager.hpp"
+#include "eda/Core/source_manager.hpp"
+#include "support/temp_directory.hpp"
 
 TEST(SourceManagerTest, RegisterFile) {
     eda::SourceManager sm;
@@ -64,7 +65,7 @@ TEST(SourceManagerTest, InvalidFileID) {
     eda::SourceManager sm;
 
     EXPECT_THROW(
-        sm.getContent(0),
+        (void)sm.getContent(0),
         std::out_of_range
     );
 }
@@ -77,7 +78,7 @@ TEST(SourceManagerTest, InvalidOffset) {
     );
 
     EXPECT_THROW(
-        sm.getLocation(id, 4),
+        (void)sm.getLocation(id, 4),
         std::out_of_range
     );
 }
@@ -130,4 +131,47 @@ TEST(SourceManagerTest, StableContentView) {
     }
 
     EXPECT_EQ(view, "wire a;");
+}
+
+TEST(SourceManagerTest, LoadsDiskFileAndPreservesBytes) {
+    const astro_test::TempDirectory directory;
+    const auto path = directory.write("top.v", "module top;\r\nendmodule\r\n");
+    eda::SourceManager sources;
+
+    const auto id = sources.loadFile(path);
+    EXPECT_EQ(sources.getFilename(id), std::filesystem::canonical(path).string());
+    EXPECT_EQ(sources.getContent(id), "module top;\r\nendmodule\r\n");
+    EXPECT_EQ(sources.getLineText(id, 2), "endmodule");
+}
+
+TEST(SourceManagerTest, ReusesFileIdForEquivalentPaths) {
+    const astro_test::TempDirectory directory;
+    const auto path = directory.write("top.v", "module top; endmodule\n");
+    eda::SourceManager sources;
+
+    const auto id = sources.loadFile(path);
+    EXPECT_EQ(sources.loadFile(directory.path() / "." / "top.v"), id);
+    EXPECT_EQ(sources.getFileCount(), 1u);
+}
+
+TEST(SourceManagerTest, RejectsMissingFileWithoutRegisteringIt) {
+    const astro_test::TempDirectory directory;
+    eda::SourceManager sources;
+
+    EXPECT_THROW(sources.loadFile(directory.path() / "missing.v"),
+                 std::filesystem::filesystem_error);
+    EXPECT_EQ(sources.getFileCount(), 0u);
+}
+
+TEST(SourceManagerTest, RejectsReversedCrossFileAndInvalidRanges) {
+    eda::SourceManager sources;
+    const auto first = sources.addVirtualFile("first.v", "abc");
+    const auto second = sources.addVirtualFile("second.v", "xyz");
+
+    EXPECT_THROW((void)sources.getSourceText({{first, 2}, {first, 1}}),
+                 std::invalid_argument);
+    EXPECT_THROW((void)sources.getSourceText({{first, 0}, {second, 1}}),
+                 std::invalid_argument);
+    EXPECT_THROW((void)sources.getSourceText({{first, 0}, {first, 4}}),
+                 std::out_of_range);
 }

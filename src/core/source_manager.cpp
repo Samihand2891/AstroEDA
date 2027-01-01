@@ -1,5 +1,5 @@
 
-#include "eda/core/source_manager.hpp"
+#include "eda/Core/source_manager.hpp"
 
 #include <algorithm>
 #include <fstream>

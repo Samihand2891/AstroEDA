@@ -1,4 +1,4 @@
-#include "include/eda/Core/diagnostics.hpp"
+#include "eda/Core/diagnostics.hpp"
 #include <utility>
 
 namespace eda {
@@ -37,11 +37,7 @@ void DiagnosticEngine::report(
 }
 
 
-void DiagnosticEngine::print(
-
-std::ostream&out;
-)
-const {
+void DiagnosticEngine::print(std::ostream& out) const {
     for (const auto& diag : diagnostics_) {
 
         if (source_manager_.isValidLocation(diag.location)) {

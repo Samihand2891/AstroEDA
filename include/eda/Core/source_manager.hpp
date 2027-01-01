@@ -1,4 +1,6 @@
-#include "include/Core/source_location.hpp"
+#pragma once
+
+#include "eda/Core/source_location.hpp"
 
 #include <string> 
 #include <cstdint>
@@ -8,10 +10,7 @@
 #include <deque>
 #include <unordered_map>
 
-#pragma once
-
-
-namespace {
+namespace eda {
 
 
     class SourceManager {
@@ -22,12 +21,12 @@ namespace {
         SourceManager& operator=(const SourceManager&) = delete;
 
 
-        FileID loadfile (const std::filesystem::path & path);
+        FileID loadFile(const std::filesystem::path & path);
 
         FileID addVirtualFile(
             std :: string name,
             std :: string content
-        )
+        );
 
         [[nodiscard]]
 
@@ -85,7 +84,7 @@ namespace {
             };
 
             std::deque<SourceFile> files_;
-            std::unordered_map<std::string , FileID> path_to_id;
+            std::unordered_map<std::string , FileID> path_to_id_;
 
             [[nodiscard]]
             const SourceFile& getFile(FileID id) const;

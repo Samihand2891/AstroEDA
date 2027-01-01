@@ -1,0 +1,4 @@
+{
+    "design": {"top_module": "top", "verilog_files": ["top.v"]},
+    "logging": {"file": "run.log"}
+}

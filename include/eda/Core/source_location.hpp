@@ -1,51 +1,32 @@
-// Source location of the variables
-
-#include <string>
-#include source_manager.hpp
 #pragma once
 
-namespace {
+#include <cstdint>
+
+namespace eda {
 
 using FileID = std::uint32_t;
-
 inline constexpr FileID InvalidFileID = 0;
 
-    struct Sourcelocation {
-        
-        FileID file_id =InvalidFileID;
-        std::uint32_t offset =0;
+struct SourceLocation {
+    FileID file_id = InvalidFileID;
+    std::uint32_t offset = 0;
 
-        [[nodiscard]]
+    [[nodiscard]]
+    constexpr bool isValid() const noexcept {
+        return file_id != InvalidFileID;
+    }
 
-        constexpr bool isValid() const noexcept {
-            return file_id != InvalidFileID;
-        }
+    constexpr bool operator==(const SourceLocation&) const noexcept = default;
+};
 
-        constexpr bool operator==(
-        const SourceLocation&) const noexcept = default;
+struct SourceRange {
+    SourceLocation begin;
+    SourceLocation end; // Exclusive byte offset.
+};
 
-    
-
-
-
-    };
-
-    struct SourceRange {
-
-        Sourcelocation begin;
-        Sourcelocation end;
-        
-
-
-
-    };
-
-    struct LineColumn {
-        std::uint32_t line;
-        std:: uint32_t column;
-    } 
-    
-
-
+struct LineColumn {
+    std::uint32_t line;
+    std::uint32_t column;
+};
 
 }

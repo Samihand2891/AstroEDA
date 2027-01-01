@@ -2,8 +2,8 @@
 
 #pragma once
 
-#include "eda/core/source_location.hpp"
-#include "eda/core/source_manager.hpp"
+#include "eda/Core/source_location.hpp"
+#include "eda/Core/source_manager.hpp"
 
 #include <string>
 #include <vector>
@@ -27,12 +27,12 @@ namespace eda {
         std::string message;
 
 
-    }
+    };
 
     class DiagnosticEngine {
 
         public :
-            explicit : DiagnosticEngine(const SourceManager & sm)
+            explicit DiagnosticEngine(const SourceManager & sm)
              :source_manager_(sm) {}
 
              void report(
@@ -65,8 +65,8 @@ namespace eda {
                  const SourceManager & source_manager_;
                  std::vector<Diagnostic> diagnostics_;
 
-                 std::size_t error_count=0;
-                 std::size_t warning_count =0;
+                 std::size_t error_count_ = 0;
+                 std::size_t warning_count_ = 0;
 
                  static const char* severityName(Severity severity);
 

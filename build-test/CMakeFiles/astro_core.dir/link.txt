@@ -1,0 +1,2 @@
+/usr/bin/ar qc libastro_core.a CMakeFiles/astro_core.dir/src/core/source_manager.cpp.o CMakeFiles/astro_core.dir/src/core/diagnostics.cpp.o CMakeFiles/astro_core.dir/src/core/logger.cpp.o CMakeFiles/astro_core.dir/src/core/config.cpp.o
+/usr/bin/ranlib libastro_core.a
